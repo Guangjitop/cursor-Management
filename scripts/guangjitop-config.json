@@ -1,0 +1,12 @@
+{
+  "projectName": "cursor-management",
+  "description": "Cursor 账号管理器 - 管理你的 Cursor Token",
+  "githubUsername": "Guangjitop",
+  "repositoryName": "cursor-Management",
+  "appId": "com.guangjitop.cursormanagement",
+  "productName": "Cursor账号管理器",
+  "version": "1.0.0",
+  "author": "Guangjitop",
+  "license": "MIT",
+  "clearHistory": false
+}

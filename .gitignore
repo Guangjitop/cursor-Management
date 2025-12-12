@@ -28,4 +28,11 @@ Thumbs.db
 # Assets
 assets/
 
+# Kiro and Spec Workflow
+.kiro/
+.spec-workflow/
+
+# Backup files
+*.backup-*
+
 

@@ -1,0 +1,12 @@
+{
+  "projectName": "cursor-account-manager",
+  "description": "Cursor 账号管理器 - 管理你的 Cursor Token",
+  "githubUsername": "YourGitHubUsername",
+  "repositoryName": "your-repository-name",
+  "appId": "com.yourname.cursor-manager",
+  "productName": "Cursor账号管理器",
+  "version": "1.0.0",
+  "author": "Your Name",
+  "license": "MIT",
+  "clearHistory": false
+}

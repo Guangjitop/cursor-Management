@@ -1,0 +1,12 @@
+{
+  "projectName": "my-cursor-manager",
+  "description": "我的 Cursor 账号管理器 - Fork 自 Yuan-cursor",
+  "githubUsername": "YourUsername",
+  "repositoryName": "my-cursor-manager",
+  "appId": "com.yourname.cursor-manager",
+  "productName": "我的Cursor管理器",
+  "version": "1.0.0",
+  "author": "Your Name",
+  "license": "MIT",
+  "clearHistory": false
+}
